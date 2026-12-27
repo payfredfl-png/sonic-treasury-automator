@@ -1,1 +1,12 @@
 .env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.env.*
+*.pickle
+*.pkl
+*secret*.json
+*token*.json
+*credential*.json
+.config/
